@@ -19,7 +19,7 @@ for i,s in L:
             e=next((m for m in range(j,len(ws)) if st[m] is not None),None);hi=st[e] if e else d;st[j]=st[j-1]+(hi-st[j-1])/((e or len(ws))-j+1)
     for j in range(1,len(ws)):st[j]=max(st[j],st[j-1]+.06)
     e=st[1:]+[d];gap={'end':0,'pizza':.22,'panic':.14,'grab':.3,'happy':.25,'stop':.4,'watch':.3,'night':.15,'midnight':.45}.get(i,.14)
-    tl.append(dict(id=i,start=round(t,3),end=round(t+d,3),words=[[re.sub(r'[,.]','',w),round(t+b,3),round(t+c,3)] for w,b,c in zip(ws,st,e)]))
+    tl.append(dict(id=i,start=round(t,3),end=round(t+d,3),words=[[re.sub(r'[,.!]','',w),round(t+b,3),round(t+c,3)] for w,b,c in zip(ws,st,e)]))
     print(i,round(d,2),'heard:',q.result.text,'| missed:',miss);out+=[a,np.zeros(int(gap*sr))];t+=d+gap
 T=t+3.4
 for a,b in zip(tl,tl[1:]):a['cut']=round(b['start']-.04,3)
