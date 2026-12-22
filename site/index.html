@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blockreel Academy</title>
+<meta name="claude:search" content="Course landing page for learning to make blocky Roblox-style videos with AI. Visitors watch example clips, browse the lesson list, see what is included and the price, and read the FAQ. Dark night-time look with a giant wooden robot under floodlights, orange headline and a sky-blue buy button. Also a sales page or course storefront template.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#080916;--panel:#14162b;--line:#ffffff2e;--ink:#fff8ec;--mute:#b9b8cb;--sky:#7fd6ff;--sun:#ffb547;--hot:#f2703a;--ok:#4ade80}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}a{color:inherit}
+h1,h2,.brand,.big{font-stretch:125%;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,5vw,46px);margin-bottom:14px}h3{margin:0;font-size:17px}
+p{margin:0;max-width:62ch}ul,ol{list-style:none;margin:0;padding:0}
+.w{width:min(1200px,100%);margin:auto;padding-inline:max(16px,3vw)}
+section{padding-block:clamp(48px,8vw,96px)}.lead{color:var(--mute);font-size:17px;margin-bottom:30px}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;flex-direction:column;isolation:isolate;overflow:hidden;padding:0}
+.hero>img{position:absolute;z-index:-2;inset:0 0 auto;width:100%;height:640px;object-fit:cover;object-position:50% 0}
+.hero::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(#080916a8,#08091600 16%,#08091600 210px,#080916cc 400px,var(--bg) 630px)}
+header{display:flex;align-items:center;gap:12px;padding-block:16px;position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font-size:18px;text-decoration:none;margin-right:auto;min-height:44px}
+.brand i{width:32px;height:32px;border-radius:9px;background:linear-gradient(120deg,#ffc24f,#ff7d3c);box-shadow:0 0 22px #ff9a4080}
+.ic{width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:#262940b8;color:inherit;display:grid;place-items:center;cursor:pointer;padding:0}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+nav{position:absolute;right:max(16px,3vw);top:74px;background:#171a30;border:1px solid var(--line);border-radius:16px;padding:8px;width:220px}
+nav[hidden]{display:none}nav a{display:block;padding:11px 14px;border-radius:10px;text-decoration:none;font-weight:600}nav a:hover{background:#ffffff14}
+.copy{margin-top:auto;padding-top:clamp(235px,34svh,360px);padding-bottom:40px}
+.stat{display:inline-flex;gap:14px;align-items:center;background:#1b1c2eeb;border:1px solid var(--line);border-radius:14px;padding:9px 16px;margin-bottom:18px;color:#e6e4f0;font-size:15px}
+.stat b{font-stretch:125%;font-weight:800;color:var(--sky);font-size:19px}.stat span+span{border-left:1px solid var(--line);padding-left:14px}
+h1{font-size:clamp(31px,8.6vw,66px);max-width:15ch;text-wrap:wrap}
+h1 em{font-style:normal;background:linear-gradient(100deg,#ffc34f,#f2703a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.row{display:flex;flex-wrap:wrap;gap:10px}.pills{margin:18px 0 22px;gap:8px}
+.pills li{display:flex;gap:8px;align-items:center;border:1px solid #7fd6ff66;background:#2c3a52a8;border-radius:99px;padding:8px 15px 8px 11px;font-weight:600;font-size:15px}.pills svg{color:var(--sky);width:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:12px 24px;border-radius:16px;font:700 18px/1.2 Archivo,Arial,sans-serif;text-decoration:none;border:1px solid var(--line);background:#34364ab8;color:var(--ink);cursor:pointer}
+.buy{border-color:#c5efff;background:linear-gradient(#a5e8ff,#4cbcff);color:#082338}.btn:hover{filter:brightness(1.08)}
+.checks{display:grid;gap:9px;margin:22px 0 16px}.checks li{display:flex;gap:11px;font-weight:600}.checks svg{color:var(--ok)}
+.fine{font-size:14px;color:var(--mute)}
+/* clips */
+.clips{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.clips figure{margin:0;flex:1 0 min(74%,300px);scroll-snap-align:start}
+.clips button{all:unset;box-sizing:border-box;display:block;width:100%;position:relative;cursor:pointer;border-radius:20px;overflow:hidden;background:#000}
+.clips button:focus-visible{outline:3px solid var(--sky);outline-offset:-3px}
+.clips video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.clips i{position:absolute;inset:auto auto 14px 14px;width:52px;height:52px;border-radius:50%;background:#fff8ec;color:#080916;display:grid;place-items:center}.clips .on i{opacity:0}
+.clips i svg,.btn .pl{fill:currentColor}figcaption{padding:12px 2px;font-weight:700}figcaption span{display:block;font-weight:400;color:var(--mute);font-size:15px}
+/* lessons */
+.les{background:var(--sun);color:#1f1206}.les .lead{color:#4b2c0c}
+.les ol{columns:2;column-gap:48px}.les li{break-inside:avoid;padding:14px 0;border-top:2px solid #1f120633}.les li p{font-size:15px;color:#4b2c0c}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.inc .big{font-size:clamp(38px,6vw,64px);color:var(--sky);margin-bottom:8px}.inc p{color:var(--mute)}
+/* price */
+.price{background:linear-gradient(#14162b,#20264a)}.price .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.price .big{font-size:clamp(56px,11vw,112px);color:var(--ink)}.price .btn{width:100%;margin-top:20px}#msg{margin-top:12px;color:var(--sun);font-weight:600}
+details{border-top:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:700;font-size:17px;padding:14px 0}details p{color:var(--mute);padding-bottom:16px}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:14px}
+@media(min-width:900px){.hero{min-height:min(100svh,860px)}.hero>img{left:auto;right:0;width:56%;height:100%;object-position:50% 12%}
+.hero{background:linear-gradient(#22264a,#484d74 55%,#14162b)}.hero::before{background:linear-gradient(90deg,#0d0f22 45%,#0d0f2200 78%),linear-gradient(#0000 78%,var(--bg))}.hero>img{height:100%}.copy{padding-top:20px;margin-block:auto}h1{font-size:clamp(44px,4.9vw,66px)}.copy>*{max-width:640px}}
+@media(max-width:700px){.les ol{columns:1}.inc,.price .w{grid-template-columns:minmax(0,1fr);gap:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="hero"><img src="hero.jpg" alt="Giant wooden robot walking down a city road at night between two floodlights">
+<header class="w" style="margin:0 auto"><a class="brand" href="#top" id="top"><i></i>Blockreel Academy</a>
+<button class="ic" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+<nav id="nav" hidden><a href="#examples">Example videos</a><a href="#lessons">Lessons</a><a href="#included">What's included</a><a href="#price">Price</a><a href="#details">Questions</a></nav></header>
+<div class="copy w">
+<div class="stat"><span><b>11</b> lessons</span><span><b>7</b> subtitle languages</span></div>
+<h1>Make Roblox videos with AI <em>that can earn money.</em></h1>
+<ul class="row pills"><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>No animation skills</li><li><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>No editing skills</li></ul>
+<div class="row"><a class="btn buy" href="#price">Get full access <span>—</span> <span class="p"></span><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+<a class="btn" href="#examples"><svg class="pl" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>See example videos</a></div>
+<ul class="checks" id="ck"></ul>
+<p class="fine">Needs a computer (about 2018 or newer, 8 GB RAM). Paid AI subscriptions needed, not included. Earnings not guaranteed. <a href="#details">Details</a></p>
+</div></div>
+<main>
+<section id="examples"><div class="w"><h2>One world, three shots</h2><p class="lead">Tap a clip to play it. Vertical 9:16, ready for TikTok, Reels and Shorts.</p><div class="clips" id="clips"></div></div></section>
+<section class="les" id="lessons"><div class="w"><h2>From blank page to posted video</h2><p class="lead">11 short lessons, in the order you'll use them.</p><ol id="ls"></ol></div></section>
+<section id="included"><div class="w"><h2>Everything that comes with it</h2><p class="lead">Download it once and reuse it on every video.</p><div class="inc">
+<div><div class="big">6 PDFs</div><p>Hook ideas, shot list, prompt cheat sheet, sound guide, posting checklist and monetization rules by platform.</p></div>
+<div><div class="big">1 kit</div><p>The starter setup: characters, lighting and camera settings, so your first video already has the look.</p></div>
+<div><div class="big">1 prompt</div><p>The full master prompt. Swap in your story and it writes the scenes, shots and voice lines.</p></div></div></div></section>
+<section class="price" id="price"><div class="w"><div><h2>Full access</h2><div class="big p"></div><p class="lead" style="margin:12px 0 0">One payment for the lessons, PDFs, starter kit and master prompt.</p></div>
+<div><ul class="checks" id="ck2"></ul><button class="btn buy" id="buy">Get full access</button><p id="msg" role="status"></p></div></div></section>
+<section id="details"><div class="w"><h2>Before you buy</h2><div id="faq"></div></div></section>
+</main>
+<footer><div class="w">Blockreel Academy is an independent course. It is not affiliated with, endorsed by or sponsored by Roblox Corporation.</div></footer>
+<script>{
+// ---- Edit these ----
+const PRICE='$24.99';
+const CHECKOUT_URL='';            // paste your Stripe, Gumroad or Whop link here
+const inc=['11 video lessons + 6 bonus PDFs','Starter kit: the exact setup for the same look','Full master prompt for any story','Subtitles in 7 languages'];
+const clips=[['The giant arrives','Low camera, floodlights, slow walk'],['Run!','Character runs at the camera'],['Face to face','Over-the-shoulder reveal']];
+const lessons=[['Pick a story people finish','Hooks, stakes and a twist in under a minute'],['Set up your tools','What to install and which plans you need'],['Use the master prompt','Turn one idea into a full scene list'],['Design your character','Keep the same look in every shot'],['Build the world','Streets, lighting and fog'],['Shoot like a film','Low angles, reveals and camera moves'],['Animate with AI','Get clean motion and fix bad takes'],['Add voices','Narration and characters'],['Sound and music','Footsteps, impacts and tension'],['Put it together','Cuts, captions and export settings'],['Post and earn','Schedules, platform rules and payouts']];
+const faq=[['Will I make money?','There is no guarantee. Income depends on your videos, your audience and each platform\'s rules on eligibility and AI content.'],['What computer do I need?','A Windows PC or Mac from about 2018 or newer with 8 GB of RAM. A phone alone is not enough.'],['Are the AI tools included?','No. You need your own paid AI subscriptions. The setup lesson covers which ones before you spend anything.'],['Do I need to know Roblox Studio or editing?','No. The lessons start from zero.']];
+// --------------------
+const $=i=>document.getElementById(i),tick='<svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg>';
+document.querySelectorAll('.p').forEach(e=>e.textContent=PRICE);
+$('ck').innerHTML=$('ck2').innerHTML=inc.map(t=>`<li>${tick}${t}</li>`).join('');
+$('ls').innerHTML=lessons.map(([a,b])=>`<li><h3>${a}</h3><p>${b}</p></li>`).join('');
+$('faq').innerHTML=faq.map(([a,b],i)=>`<details ${i?'':'open'}><summary>${a}</summary><p>${b}</p></details>`).join('');
+$('clips').innerHTML=clips.map(([a,b],i)=>`<figure><button aria-label="Play or pause: ${a}"><video src="clip${i}.mp4" poster="clip${i}.jpg" muted loop playsinline preload="none"></video><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></button><figcaption>${a}<span>${b}</span></figcaption></figure>`).join('');
+document.querySelectorAll('.clips button').forEach(b=>{const v=b.firstChild;b.onclick=()=>v.paused?v.play().catch(()=>{}):v.pause();v.onplay=()=>b.classList.add('on');v.onpause=()=>b.classList.remove('on')});
+const nav=o=>{$('nav').hidden=!o;$('menu').setAttribute('aria-expanded',o)};
+$('menu').onclick=e=>{e.stopPropagation();nav($('nav').hidden)};document.onclick=()=>nav(false);document.onkeydown=e=>e.key=='Escape'&&nav(false);
+$('buy').onclick=()=>{if(CHECKOUT_URL)location.href=CHECKOUT_URL;else $('msg').textContent='Checkout isn\'t open yet.'};
+}</script></body></html>
