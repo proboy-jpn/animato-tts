@@ -1,0 +1,27 @@
+town|In my town, everyone can see how many lies you've told!|3|1.12|1|.18|1.15
+number|The number floats right above your head.|1|1.15|0|.16|1.1
+kid|Every time you lie, it goes up by one!|3|1.14|1|.22|1.15
+grandma|My grandma only has two.|-1.5|.98|-1.5|.18|1.05
+sales|The car salesman? He has nine thousand!|4.5|1.08|1.5|.32|1.2
+neighbor|My neighbor says he never lies.|0|1.08|0|.12|1.1
+neighbor2|His number went up while he said it!|3.5|1.16|1|.36|1.2
+rule|But there's one strange rule.|-3.5|.9|-3|.3|1
+mirror|You can never see your own number.|-1.5|1.0|-1.5|.18|1.05
+mirror2|Not even in a mirror.|-4|.87|-3.5|.38|1
+trust|So you have to ask someone you trust.|0|1.1|0|.16|1.1
+zero|My mom says mine is zero!|3.5|1.12|1|.14|1.15
+friends|My teacher says zero! My best friend says zero!|3|1.18|.5|.16|1.15
+perfect|I was the only perfect person in town!|4.5|1.1|1.5|.18|1.2
+cream|I even got free ice cream for being so honest!|4|1.16|1|.2|1.2
+bank|They gave me the keys to the bank!|3|1.12|1|.48|1.15
+girl|But yesterday, a new girl moved in next door.|-2.5|.96|-2|.22|1.05
+look|She looked above my head, and dropped her box.|-2|.94|-1.5|.42|1.05
+right|I said, what's wrong? It's zero, right?|2.5|1.06|0|.34|1.15
+who|She whispered, who told you that?|-4|.86|-4|.55|1
+run|So I ran home, and asked my mom again!|3|1.2|1|.26|1.15
+honey|She smiled, and said, of course it's zero, honey.|1|.98|-.5|.55|1.1
+plus|And her number, went up by one.|-4|.84|-3|.65|1
+cold|My whole body went cold.|-4.5|.84|-3.5|.36|1
+stare|I ran outside!|3|1.12|1|.12|1.15
+stare2|Everyone was staring above my head.|-1.5|.96|-1|.45|1.05
+swear|But I swear, I have never told a lie in my life.|-2|.92|-1|0|1.05

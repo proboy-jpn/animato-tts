@@ -1,0 +1,9 @@
+// node go.js sheet [w h] [ids]  |  node go.js range from to part
+const {chromium}=require('playwright'),fs=require('fs'),http=require('http'),path=require('path'),{spawn}=require('child_process');
+const T={'.js':'text/javascript','.html':'text/html','.json':'application/json','.woff2':'font/woff2'};
+const s=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]);const f=p=='/tl.json'?__dirname+'/voice/tl.json':path.join(__dirname,p);if(!fs.existsSync(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',T[path.extname(f)]||'application/octet-stream');fs.createReadStream(f).pipe(r)}).listen(0);
+(async()=>{const m=process.argv[2],port=s.address().port;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage({viewport:{width:540,height:960}});p.on('pageerror',e=>console.log('ERR',e.message));p.on('console',m=>['error','warning'].includes(m.type())&&!/GPU stall|swiftshader/i.test(m.text())&&console.log(m.text().slice(0,300)));
+const [w,h]=m=='sheet'?[360,640]:[1080,1920].map(x=>x*(+process.env.Q||.6667)|0);await p.goto(`http://localhost:${port}/pfp.html?w=${w}&h=${h}`);await p.waitForFunction('window.ready',{timeout:60000});
+const shot=async(t,q=.95,c=true)=>Buffer.from((await p.evaluate(([t,q,c])=>{draw(t,c);return document.querySelector('canvas').toDataURL('image/jpeg',q)},[t,q,c])).split(',')[1],'base64');
+for(const k of [0,1,2]){await p.evaluate(k=>pfp(k),k);fs.writeFileSync(`pfp${k+1}.png`,Buffer.from((await p.evaluate(()=>document.querySelector('canvas').toDataURL('image/png'))).split(',')[1],'base64'))}
+await b.close();s.close()})().catch(e=>{console.log('FAIL',e.message);process.exit(1)});

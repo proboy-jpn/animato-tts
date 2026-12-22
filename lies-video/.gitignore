@@ -1,0 +1,9 @@
+node_modules
+*.mp4
+*.wav
+*.npy
+*.onnx
+*.bin
+*.log
+sh/
+__pycache__
