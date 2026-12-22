@@ -14,7 +14,7 @@ pip install kokoro-onnx soundfile numpy scipy praat-parselmouth sherpa-onnx
 # and sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 (github.com/k2-fsa/sherpa-onnx, release asr-models)
 cd voice && mkdir -p l2 && python record.py && python timeline.py PATH_TO_PARAKEET
 ffmpeg -y -i vo_raw.wav -af "highpass=f=85,equalizer=f=3000:t=q:w=1:g=2.5,treble=g=2.5:f=6500,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,alimiter=limit=0.9" -ar 24000 vo.wav && cd ..
-python sound.py && ffmpeg -y -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=7 -ar 44100 mixn.wav
+ffmpeg -y -i voice/vo.wav -af loudnorm=I=-14:TP=-1.5:LRA=7,aresample=44100 -ac 2 mixn.wav   # voice only; for music and effects run sound.py and use mix.wav instead
 node go.js sheet   # quick preview frames in sh/
 bash render.sh     # gravity-town-final.mp4
 ```
