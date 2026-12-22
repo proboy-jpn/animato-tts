@@ -1,0 +1,7 @@
+node_modules
+sh
+*.wav
+part*.mp4
+*.onnx
+*.bin
+*.npy
