@@ -5,3 +5,5 @@ part*.mp4
 *.onnx
 *.bin
 *.npy
+*.mp4
+r?.log
