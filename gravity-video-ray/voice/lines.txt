@@ -1,0 +1,23 @@
+town|In my town, gravity turns off every single day at noon!|3|1.1|1|.16|1.15
+float|For exactly sixty seconds, everything floats!|3|1.08|1|.18|1.15
+siren|So when the siren rings, everybody grabs onto something.|1|1.14|0|.16|1.1
+balloon|Moms walk their kids like balloons!|3.5|1.1|1|.14|1.2
+pizza|And the pizza guy delivers straight to your window!|3.5|1.12|1|.36|1.2
+sad|But yesterday, I made the biggest mistake of my life.|-3|.94|-2|.28|1.05
+bill|I was counting my last five dollars, when the siren rang.|-.5|1.04|-.5|.18|1.1
+letgo|My money flew away, so I let go of the pole to catch it!|3|1.16|1|.2|1.15
+rise|And I went up. Past the roofs. Past the birds.|1|1.02|0|.22|1.15
+panic|I only had ten seconds before gravity came back!|3.5|1.16|1.5|.25|1.15
+reveal|But then I saw it. A secret town, hiding on top of the clouds!|1.5|1.0|0|.2|1.2
+wave|And it was full of everyone who ever let go.|0|1.0|-.5|.2|1.1
+bob|Even my neighbor Bob, who went missing three years ago.|-1|1.0|-1|.28|1.05
+grab|He yelled, grab my hand!~ Three!~ Two!~ One!|3|1.05|1.5|.32|1.1
+safe|Gravity came back, and I was safe!|3|1.06|1|.2|1.15
+free|Up here, nobody works, and nobody pays rent!|3|1.1|1|.16|1.2
+food|Every day at noon, free pizza floats right up to you!|3.5|1.12|1|.2|1.2
+happy|I told Bob, I'm never going home!|4|1.06|1.5|.42|1.2
+stop|But Bob stopped smiling.|-4|.86|-3|.5|1
+watch|He looked at his watch, and said,~ nobody told you?|-3|.92|-2.5|.45|1.05
+night|Down there, gravity turns off at noon.|-2.5|.95|-1.5|.3|1.05
+midnight|Up here, it turns off at midnight.|-4|.87|-2.5|.6|1
+end|And it was eleven fifty nine.|-4.5|.84|-3|0|1
